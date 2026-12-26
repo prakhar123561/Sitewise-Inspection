@@ -1,0 +1,3 @@
+docs\USER_GUIDE.md should walk an inspector through the following, in plain language: logging in, finding a building, starting an inspection from the site check, completing checklists, taking the overview photo, logging a defect, completing and reopening, and reading the dashboard and sync screen.
+
+The demo recording should follow the checklist in Part F and run about five minutes. Turn on airplane mode before you start, so the offline requirement is visible on screen.

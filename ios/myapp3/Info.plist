@@ -2,6 +2,12 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+    <key>NSCameraUsageDescription</key>
+    <string>Used to capture site overview and defect photos.</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Used to confirm you are at the building before starting an inspection.</string>
+    <key>NSFaceIDUsageDescription</key>
+    <string>Used to unlock the app with Face ID.</string>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>CFBundleDevelopmentRegion</key>
